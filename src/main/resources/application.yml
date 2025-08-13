@@ -20,27 +20,10 @@ jwt:
 
 
 twilio:
-  accountSid: ${TWILIO_ACCOUNT_SID:ACd84a9d0b623ec6f74de55b23bf30a344}
-  authToken: ${TWILIO_AUTH_TOKEN:0ba36ca7e5877d862a2e8ace7a859aea}
+  accountSid: ${TWILIO_ACCOUNT_SID:}
+  authToken: ${TWILIO_AUTH_TOKEN:}
   fromNumber: ${TWILIO_FROM_NUMBER:+18157706835}
-  messagingServiceSid: ${TWILIO_MESSAGING_SERVICE_SID:MGe01398d5cd19bd5d17c66bf79755b8dd}
+  messagingServiceSid: ${TWILIO_MESSAGING_SERVICE_SID:}
 
 
 
-
-
-#  Account SID- used to exercise the REST API
-#  ACfc997e691080e57bec4df3a8a46a10b6
-#  Test Auth token
-#
-#  362258b408977961ac86f526ee42d0e0
-
-
-#  Account SID- used to exercise the REST API
-#  ACd84a9d0b623ec6f74de55b23bf30a344
-#  Auth token
-#
-#  Request a secondary token
-#  Sensitive information. Store your token securely to protect your account. Learn more
-#
-#  0ba36ca7e5877d862a2e8ace7a859aea
